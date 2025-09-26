@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "873232195589",
+    "project_id": "ecotrack-cf0f9",
+    "storage_bucket": "ecotrack-cf0f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873232195589:android:da800d865b0d730fd53c6c",
+        "android_client_info": {
+          "package_name": "com.example.ecotrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm5_m3My9ESyLKDGdJ9LLP3tS8xAQeojA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873232195589:android:d0e3834a456dba91d53c6c",
+        "android_client_info": {
+          "package_name": "com.example.ecotrackmobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm5_m3My9ESyLKDGdJ9LLP3tS8xAQeojA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873232195589:android:864ba8f9de857aa3d53c6c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm5_m3My9ESyLKDGdJ9LLP3tS8xAQeojA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
